@@ -69,4 +69,3 @@ Back-end em **Python/Django**, banco de dados relacional **PostgreSQL** e hosped
    ```bash
    git clone [https://github.com/gon-fel/avicen-prontuario-UTI.git](https://github.com/gon-fel/avicen-prontuario-UTI.git)
    cd avicen-prontuario-UTI
-   
