@@ -1,107 +1,71 @@
-# AVICEN
+# AVICEN — Prontuário Eletrônico do Paciente (UTI Adulto)
 
-**AVICEN** é um projeto acadêmico de prontuário eletrônico voltado à Unidade de Terapia Intensiva (UTI). Nesta etapa, o repositório contém um **protótipo de alta fidelidade integrativo**, criado para representar telas, perfis profissionais e fluxos de trabalho assistenciais.
+![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![pnpm](https://img.shields.io/badge/pnpm-10-F69220?style=for-the-badge&logo=pnpm&logoColor=white)
 
-O projeto também é uma oportunidade de praticar Engenharia de Software e integrar, ao longo do curso de Análise e Desenvolvimento de Sistemas, os conhecimentos desenvolvidos nas diferentes disciplinas. A proposta é evoluir gradualmente: primeiro compreender o problema e validar a experiência por meio do protótipo; depois aprofundar a modelagem e implementar partes do sistema conforme os conteúdos do curso forem estudados.
+O **AVICEN** é um projeto acadêmico de Prontuário Eletrônico do Paciente (PEP) voltado à **Unidade de Terapia Intensiva (UTI) Adulto**. Nesta etapa, o repositório contém um **protótipo funcional de alta fidelidade**, projetado para integrar a comunicação multidisciplinar à beira-leito, reduzir a fragmentação de dados críticos na passagem de plantão e demonstrar fluxos assistenciais reais.
 
-> **Importante:** este protótipo é exclusivamente acadêmico e demonstrativo. Não é um prontuário eletrônico real e não deve ser utilizado para assistência, decisões clínicas ou armazenamento de dados reais de pacientes. Utilize apenas dados fictícios.
+O projeto também serve como laboratório prático de **Engenharia de Software** ao longo do curso de Análise e Desenvolvimento de Sistemas (FATEC Taquaritinga), evoluindo gradualmente da validação de requisitos e interface até a futura modelagem de dados e arquitetura back-end.
 
-## Objetivos do protótipo
+> **Aviso Clínico e Legal:** Este protótipo é exclusivamente acadêmico e demonstrativo. Não é um prontuário eletrônico homologado e **não deve ser utilizado** para assistência real, tomada de decisão clínica ou armazenamento de dados reais de pacientes. Utilize apenas dados fictícios.
 
-- Representar uma visão integrada das informações e atividades de uma UTI.
-- Demonstrar fluxos entre os perfis de médico, enfermeiro e técnico de enfermagem.
-- Explorar organização visual, usabilidade, regras de negócio e responsabilidades dos usuários.
-- Servir como base para discussão, validação e evolução acadêmica do projeto.
+---
 
-## Funcionalidades demonstradas
+## Objetivos do Protótipo
 
-- **Painel da UTI:** visão geral dos leitos, pacientes, prioridades e alertas.
-- **Pacientes e prontuário:** consulta de pacientes e visualização de informações do atendimento, incluindo registro demonstrativo de sinais vitais.
-- **Admissão e movimentação:** cadastro demonstrativo, alocação e movimentação entre leitos, riscos clínicos e encerramento de atendimento.
-- **Prescrições:** registro demonstrativo de medicamentos e apresentação de alertas relacionados a alergias.
-- **Aprazamento:** seleção e homologação demonstrativa de horários de medicamentos.
-- **Checagem de enfermagem:** registro demonstrativo de administração ou não administração e marcação de itens da SAE.
-- **Balanço hídrico:** lançamento de entradas e saídas e visualização de saldos calculados na tela.
-- **Dispositivos invasivos:** acompanhamento demonstrativo de inserção, permanência e retirada.
-- **Passagem de plantão:** compilação de informações, dispositivos e pendências para demonstrar a transição de cuidado.
-- **Pendências:** visualização de tarefas atribuídas ao perfil demonstrativo selecionado.
+- Representar uma visão integrada das informações clínicas e rotinas assistenciais de uma UTI.
+- Demonstrar a divisão de responsabilidades e fluxos entre **Médico**, **Enfermeiro** e **Técnico de Enfermagem**.
+- Validar organização visual, usabilidade à beira-leito e regras de negócio antes da implementação definitiva.
+- Servir como base técnica para discussão, testes de usabilidade e evolução acadêmica.
 
-Os fluxos e regras exibidos são exemplos para prototipação; não equivalem a protocolos clínicos validados.
+---
 
-## Tecnologias desta versão
+## Funcionalidades Demonstradas
 
-O protótipo disponível neste repositório foi desenvolvido com:
+*Nota: Os fluxos e regras exibidos são exemplos para prototipação e não substituem protocolos clínicos validados.*
 
-- React 19
-- TypeScript
-- Vite
-- Tailwind CSS 4
-- pnpm para gerenciamento de dependências
+| Módulo | Fluxo Demonstrado |
+| :--- | :--- |
+| **Painel da UTI** | Visão geral de ocupação dos leitos, gravidade dos pacientes, prioridades e alertas clínicos. |
+| **Pacientes e Prontuário** | Consulta de pacientes internados, histórico do atendimento e registro demonstrativo de sinais vitais. |
+| **Admissão e Movimentação** | Cadastro fictício, alocação/transferência entre leitos, sinalização de riscos e alta/encerramento. |
+| **Prescrições** | Lançamento demonstrativo de medicamentos com alertas visuais relacionados a alergias. |
+| **Aprazamento** | Seleção e homologação demonstrativa de horários para administração medicamentosa. |
+| **Checagem de Enfermagem** | Registro de administração ou não administração e marcação de itens da SAE. |
+| **Balanço Hídrico** | Lançamento de ganhos e perdas hídricas com cálculo automático de saldos parciais e totais na tela. |
+| **Dispositivos Invasivos** | Controle demonstrativo de inserção, tempo de permanência e retirada de dispositivos. |
+| **Passagem de Plantão** | Compilação estruturada de sinais, dispositivos e pendências para transição segura do cuidado. |
+| **Pendências** | Lista dinâmica de tarefas atribuídas conforme o perfil profissional autenticado. |
 
-Esta é a tecnologia da **versão de prototipação**. Python/Django, HTML/CSS, PostgreSQL e uma possível hospedagem em nuvem Azure são tecnologias consideradas para etapas futuras do projeto; não estão implementadas nesta versão.
+---
 
-## Como executar
+## Stack Tecnológica
+
+### Versão Atual (Protótipo Front-end)
+- **React 19** + **TypeScript**
+- **Vite** (build e servidor de desenvolvimento)
+- **Tailwind CSS 4** (estilização e layout responsivo)
+- **pnpm** (gerenciamento de pacotes)
+
+### Horizonte Futuro (Planejamento Acadêmico)
+Back-end em **Python/Django**, banco de dados relacional **PostgreSQL** e hospedagem em nuvem (**Microsoft Azure**) são tecnologias previstas para estudo e implementação nas próximas fases do curso, ainda não presentes nesta versão.
+
+---
+
+## Como Executar Localmente
 
 ### Pré-requisitos
+- **Node.js 22**
+- **pnpm 10**
 
-- Node.js 22
-- pnpm 10
+*(As versões exatas do ambiente também estão especificadas no arquivo [`.mise.toml`](./.mise.toml)).*
 
-As versões do ambiente do projeto também estão registradas em `.mise.toml`.
+### Instalação e Execução
 
-### Instalação e execução
-
-Na pasta do projeto, execute:
-
-```bash
-pnpm install
-pnpm dev
-```
-
-Abra no navegador o endereço local informado pelo Vite no terminal.
-
-Para gerar uma versão de produção e testar a compilação:
-
-```bash
-pnpm build
-```
-
-### Acesso demonstrativo
-
-Na tela inicial, selecione um perfil e preencha os campos de usuário e senha com valores fictícios. A autenticação é apenas demonstrativa; não há validação de credenciais reais.
-Para validação e usabilidade do sistema entre:
-usuário: medico. senha: medico123
-usuário: enfermeiro. senha: enfermeiro123
-usuário: tecnico. senha: tecnico123
-
-## Persistência e limitações
-
-- Algumas informações do protótipo são guardadas no `localStorage` do navegador. Isso permite demonstrar persistência local, mas não cria um banco de dados institucional nem sincroniza dados entre navegadores ou profissionais.
-- Outros dados existem somente enquanto a tela ou sessão está aberta; por exemplo, os lançamentos do balanço hídrico não são persistidos após sair da tela ou recarregar a página.
-- Não há backend, autenticação real, controle de acesso seguro, assinatura digital certificada, trilha de auditoria inviolável ou integração com dispositivos e sistemas hospitalares.
-- Horários e regras clínicas são demonstrativos e podem depender do relógio e dos dados locais do navegador.
-- O protótipo não substitui avaliação de profissionais, validação institucional, requisitos legais ou protocolos assistenciais.
-
-## Estrutura principal
-
-```text
-src/
-  App.tsx       Telas, fluxos e regras demonstrativas do protótipo
-  index.css     Estilos globais e configuração visual
-  main.tsx      Inicialização da aplicação React
-public/         Arquivos públicos utilizados pela aplicação
-```
-
-## Documentação relacionada
-
-- `DOC. AVICEN - PI.docx`: documento acadêmico do projeto, ainda em elaboração.
-- `ATUALIZACOES_PRIORIDADE_2.md` e `ATUALIZACOES_PRIORIDADE_3.md`: registros de alterações e limitações dos fluxos demonstrativos.
-- `AGENTS.md`: instruções de desenvolvimento e estrutura do projeto.
-
-## Próximas etapas
-
-As próximas etapas serão definidas pela equipe conforme a avaliação acadêmica e o avanço do curso. Entre os temas previstos para estudo e evolução estão aprofundar requisitos e modelagem, desenvolver componentes do sistema, persistência em banco de dados, segurança e implantação. As tecnologias e a arquitetura definitivas ainda precisam ser avaliadas e não são uma promessa de implementação ou prazo.
-
-## Contexto acadêmico
-
-Projeto Integrador do curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas da FATEC Taquaritinga. O AVICEN busca conectar a análise de um problema realista de software com o aprendizado progressivo de Engenharia de Software e das demais disciplinas do curso.
+1. Clone o repositório e acesse a pasta do projeto:
+   ```bash
+   git clone [https://github.com/gon-fel/avicen-prontuario-UTI.git](https://github.com/gon-fel/avicen-prontuario-UTI.git)
+   cd avicen-prontuario-UTI
