@@ -21,3 +21,6 @@ logs/
 /.opencode-skills/
 
 *.docx
+
+AGENTS.md
+CLAUDE.md
