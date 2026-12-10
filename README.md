@@ -6,7 +6,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![pnpm](https://img.shields.io/badge/pnpm-10-F69220?style=for-the-badge&logo=pnpm&logoColor=white)
 
-O **AVICEN** é um projeto acadêmico de Prontuário Eletrônico do Paciente (PEP) voltado à **Unidade de Terapia Intensiva (UTI) Adulto**. Nesta etapa, o repositório contém um **protótipo funcional de alta fidelidade**, projetado para integrar a comunicação multidisciplinar à beira-leito, reduzir a fragmentação de dados críticos na passagem de plantão e demonstrar fluxos assistenciais reais.
+O **AVICEN** é um projeto acadêmico de Prontuário Eletrônico do Paciente (PEP) voltado à **Unidade de Terapia Intensiva (UTI) Adulto**. Nesta etapa, o repositório contém um **protótipo funcional de alta fidelidade**, projetado para integrar a comunicação multidisciplinar à beira-leito, reduzir a fragmentação de dados críticos na passagem de plantão e simular fluxos assistenciais.
 
 O projeto também serve como laboratório prático de **Engenharia de Software** ao longo do curso de Análise e Desenvolvimento de Sistemas (FATEC Taquaritinga), evoluindo gradualmente da validação de requisitos e interface até a futura modelagem de dados e arquitetura back-end.
 
@@ -18,7 +18,7 @@ O projeto também serve como laboratório prático de **Engenharia de Software**
 
 - Representar uma visão integrada das informações clínicas e rotinas assistenciais de uma UTI.
 - Demonstrar a divisão de responsabilidades e fluxos entre **Médico**, **Enfermeiro** e **Técnico de Enfermagem**.
-- Validar organização visual, usabilidade à beira-leito e regras de negócio antes da implementação definitiva.
+- Avaliar a organização visual, a usabilidade e as regras de negócio propostas antes da implementação definitiva.
 - Servir como base técnica para discussão, testes de usabilidade e evolução acadêmica.
 
 ---
@@ -27,7 +27,7 @@ O projeto também serve como laboratório prático de **Engenharia de Software**
 
 *Nota: Os fluxos e regras exibidos são exemplos para prototipação e não substituem protocolos clínicos validados.*
 
-- **Interface:** temas claro e escuro, ajuste de tamanho de texto e layout adaptável.
+- **Interface:** temas claro e escuro, ajuste de tamanho de texto e layout adaptável. Há ajustes de responsividade pendentes em algumas telas.
 - **Painel da UTI:** ocupação, prioridades e Safety Huddle demonstrativo de pacientes, exames, equipamentos e infraestrutura.
 - **Pacientes e prontuário:** busca, filtros e prontuário em abas, com alertas de alergias e comorbidades e registro demonstrativo de sinais vitais.
 - **Admissão e movimentação:** admissão a partir de dados fictícios da Recepção ou do NIR, alocação e transferência entre leitos. Na alta, o médico registra a decisão, o enfermeiro organiza o destino e o técnico confirma o transporte; no óbito, o prontuário fica restrito à consulta da evolução de óbito.
@@ -81,7 +81,7 @@ pnpm dev
 
 Abra no navegador o endereço local informado pelo Vite no terminal.
 
-No PowerShell do Windows, caso a execução de scripts esteja bloqueada, use `pnpm.cmd install` e `pnpm.cmd dev`.
+No PowerShell do Windows, caso a execução de scripts esteja bloqueada, use `pnpm.cmd install`, `pnpm.cmd dev` e `pnpm.cmd build`.
 
 Para gerar uma versão de produção e testar a compilação:
 
@@ -101,7 +101,7 @@ Na tela inicial, use uma das contas fictícias abaixo. O perfil é definido pela
 
 ## Persistência e limitações
 
-- Algumas informações, incluindo lançamentos e homologações do balanço hídrico, são guardadas no `localStorage` do navegador. Isso permite demonstrar persistência local, mas não cria um banco de dados institucional nem sincroniza dados entre navegadores ou profissionais.
+- Algumas informações, incluindo lançamentos e homologações do balanço hídrico, são guardadas no `localStorage` do navegador. Isso permite demonstrar persistência local, mas não cria um banco de dados institucional nem sincroniza dados entre navegadores ou profissionais. Limpar os dados do site no navegador pode apagar esses registros.
 - Outros dados existem somente enquanto a tela ou sessão está aberta, como a resposta clínica aos alertas e a simulação de transmissão e aceite do plantão. O rascunho do plantão pode ser salvo localmente.
 - Para exportar a passagem, revise e salve o rascunho de cada paciente ativo durante a visita à tela. A revisão é reiniciada ao sair da tela, mas os rascunhos permanecem no navegador. Medicações em infusão e pendências do relatório são anotações manuais; os dados apresentados devem ser conferidos.
 - Não há backend, autenticação real, controle de acesso seguro, assinatura digital certificada, trilha de auditoria inviolável ou integração com dispositivos e sistemas hospitalares.
@@ -121,13 +121,12 @@ public/         Arquivos públicos utilizados pela aplicação
 
 ## Documentação relacionada
 
-- `DOC. AVICEN - PI.docx`: documento acadêmico do projeto, ainda em elaboração.
 - `ATUALIZACOES_PRIORIDADE_2.md` e `ATUALIZACOES_PRIORIDADE_3.md`: registros de alterações e limitações dos fluxos demonstrativos.
 - `AGENTS.md`, quando disponível localmente: instruções de desenvolvimento e estrutura do projeto.
 
 ## Próximas etapas
 
-As próximas etapas serão definidas pela equipe conforme a avaliação acadêmica e o avanço do curso. Entre os temas previstos para estudo e evolução estão aprofundar requisitos e modelagem, desenvolver componentes do sistema, persistência em banco de dados, segurança e implantação. As tecnologias e a arquitetura definitivas ainda precisam ser avaliadas e não são uma promessa de implementação ou prazo.
+As próximas etapas serão definidas pela equipe conforme a avaliação acadêmica e o avanço do curso. Entre os temas previstos para estudo e evolução estão aprofundar requisitos e modelagem, desenvolver componentes do sistema, persistência em banco de dados, segurança e implantação. Também estão previstos testes no protótipo e o registro dos problemas encontrados para consulta na implementação futura. As tecnologias e a arquitetura definitivas ainda precisam ser avaliadas e não são uma promessa de implementação ou prazo.
 
 ## Contexto acadêmico
 
